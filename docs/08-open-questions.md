@@ -42,3 +42,7 @@
 23. Any real client testimonial (VandiZone client?) we can quote, with permission?
 24. ✅ 2026-09-22 abishekmk.dev (D-021). Domain name for the site
 25. Should the landing page also have a full Tamil version?
+
+## Applications
+26. ✅ 2026-11-26 yes to both — Software Engineer, willing to work on site in Coimbatore. **GOAT Robotics (D-034)**: the letter applies for "a Software Engineer position" and says you would work on site in Coimbatore, next to the robot on a customer’s floor.
+27. ✅ 2026-11-26 **plain**. **GOAT Robotics**: which edition to send. The pack is therefore `Abishek-MK-Cover-Letter-GOAT-Robotics.pdf` + `Abishek-MK-Resume.pdf` + `Abishek-MK-CV.pdf`, all plain.
