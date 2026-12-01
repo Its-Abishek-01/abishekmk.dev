@@ -84,7 +84,7 @@ export default function LandingBehaviors() {
     cleanups.push(() => { stepIO.disconnect(); clearInterval(buildIv); });
 
     /* statement words */
-    const st = $('#statement'), KEY = ['one', 'developer,', 'store.', 'massclick', 'vandizone'];
+    const st = $('#statement'), KEY = ['one', 'developer,', 'store.', 'vandizone'];
     if (st && !st.dataset.split) {
       st.dataset.split = '1';
       st.innerHTML = (st.textContent || '').split(' ').map(w => '<span class="w' + (KEY.includes(w.toLowerCase()) ? ' k' : '') + '">' + w + '</span>').join(' ');
@@ -165,8 +165,6 @@ export default function LandingBehaviors() {
       });
       gsap.to('.p-vz .ph1', { y: -30, rotate: -10, ease: 'none', scrollTrigger: { trigger: '.p-vz', start: 'top bottom', end: 'bottom top', scrub: true } });
       gsap.to('.p-vz .ph2', { y: 30, rotate: 9, ease: 'none', scrollTrigger: { trigger: '.p-vz', start: 'top bottom', end: 'bottom top', scrub: true } });
-      gsap.from('.p-mc .floaty', { y: 40, opacity: 0, stagger: .12, duration: 1, ease: 'expo.out', scrollTrigger: { trigger: '.p-mc', start: 'top 60%' } });
-      gsap.to('.p-mc .floaty', { y: (i: number) => [-30, 20, -20][i] ?? 0, ease: 'none', scrollTrigger: { trigger: '.p-mc', start: 'top bottom', end: 'bottom top', scrub: true } });
       rise('.why > div', '.why'); rise('.areas span', '.areas', { y: 20, stagger: .04 });
       rise('.dev > *', '.dev', { y: 40 });
       rise('.faq details', '.faq', { y: 24, stagger: .05 });

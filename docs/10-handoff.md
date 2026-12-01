@@ -31,7 +31,7 @@ Read order: `CLAUDE.md` → **this file** → `docs/06-progress.md` (live state)
 | ongoing | **VandiZone**: his OWN freelance project with a direct client. Feature it prominently. **Not just two apps** — confirmed 2026-10-27 (D-031) as a solo-built marketplace for hiring JCBs, cranes and goods trucks: the customer app, the VZ Captain app (driver + fleet-owner sides), a ~20-module office console at `/admin` and the public website, all on Firebase with Cloud Functions. Full feature list = the *VandiZone — the platform* section of `docs/02-content-inventory.md`, taken from his Caller Handbook v1.0. **Name the product, publish no rupee figures, percentages or thresholds** — the handbook is internal and says every figure in it is an example |
 | — | **COS OD**: his own project (Flutter + Laravel attendance app) |
 
-**Never make the site Massclick-only.** Every number shown must be in `docs/02-content-inventory.md` with a source (no fabrication).
+**The freelance landing page (`/`) never names Massclick** (D-035); keep Massclick to `/portfolio`, the résumés and the CV. **Never make the portfolio Massclick-only.** Every number shown must be in `docs/02-content-inventory.md` with a source (no fabrication).
 
 ## 3. Live infrastructure
 
