@@ -93,17 +93,18 @@ Legend: `[ ]` not started · `[~]` in progress · `[x]` done · `[-]` dropped
 - [x] Cover letter template, both editions (D-033): `resume/abishek-mk-cover-letter.html` and `-color.html` → the two Cover-Letter PDFs, 1 A4 page each, 6 mm spare
 - [x] Application 1 — **GOAT Robotics** (D-034): `resume/abishek-mk-cover-letter-goat-robotics.html` (+ `-color`) → `resume/Abishek-MK-Cover-Letter-GOAT-Robotics.pdf` (+ `-Color`), 1 A4 page each, 11–12 mm spare, no slots left. **Not sent** — Abishek emails it to hr@goat-robotics.com with the résumé and CV attached. Subject, body and the attachment list are written out in `resume/email-goat-robotics.md` (email only: their /careers form takes a single file)
 - [x] Skills update 2026-12-29: OAuth 2.0, JWT, rate limiting (résumés + CV) and TypeScript (résumés); sources in `02-content-inventory.md`; four PDFs re-rendered (résumés 1 page, CVs 3). CV only: web, server, AI/ML, testing and SMS skills added. Portfolio `stack.json` (content.ts + prototype v05) carries the same skills.
-- [x] OG images and favicon (2026-12-29): Slash A logo (`design/logo/`) in `app/favicon.ico`, `icon.png`, `apple-icon.png`; `opengraph-image.png` for `/` and `/portfolio`, colours from `design/tokens.json`. Not built or deployed yet
+- [x] OG images and favicon (2026-12-29): Slash A logo (`design/logo/`) in `app/favicon.ico`, `icon.png`, `apple-icon.png`; `opengraph-image.png` for `/` and `/portfolio`, colours from `design/tokens.json`. Live 2026-12-29
 
 ## Phase 7: Launch
 - [ ] Custom domain + SSL on App Hosting
-- [ ] SEO: metadata, sitemap, JSON-LD `Person`
-- [ ] Google Search Console
-- [ ] Update LinkedIn / GitHub profile links
+- [x] SEO: metadata, sitemap, JSON-LD `Person` (live)
+- [x] Google Search Console: sitemap + indexing requested (Abishek, 2026-12-29); indexing not yet confirmed
+- [x] Update LinkedIn / GitHub profile links (Abishek, 2026-12-29)
 
 ## Session log
 | Date | What happened |
 |---|---|
+| 2026-12-29 | Skills refreshed on résumés, CV and portfolio (D-037); Slash A logo, link previews and `/contact.sh` redirect (D-038). Deployed and checked live. The site's packages are still not installed locally, so no local typecheck or build |
 | 2026-12-01 | Local `dev` brought up to `origin/dev` (was 12 commits behind, incl. the GOAT Robotics letter). Massclick removed from the landing page (D-035): card, statement clause, highlight key, card animations; `port_prototypes.py` re-run, only `lib/landing/markup.ts` changed. Typecheck not run (`node_modules` not installed). Same day: VandiZone card retold as the marketplace (D-036). Needs Abishek's push to go live. |
 | 2026-09-22 | Interim domain `abishek.wiozen.in` swapped in everywhere `abishekmk.dev` was hardcoded (D-026); Google Search Console verification meta tag added to `app/layout.tsx`. Couldn't run typecheck (`node_modules` not installed locally) — changes are simple string literals, low risk. |
 | 2026-11-26 | Cover letter filled in for **GOAT Robotics** (D-034), the first application off the template: an AMR manufacturer in Neelambur, Coimbatore, whose careers page hires software engineers year-round and asks applicants to "tell us what you want to build". Both editions rendered and verified at 1 page (11 mm spare plain, 12 mm navy), no slot tint left. The “why them” paragraph points VandiZone’s dispatch, console and proof-of-work at their GT Studio and Orchestrix software; company facts read off goat-robotics.com the same day. The template itself was not touched. **Nothing sent** — sending is Abishek’s to do. He confirmed the framing the same day: Software Engineer, on site in Coimbatore `[confirmed]`. He sends the **plain** edition `[confirmed]`: `Abishek-MK-Cover-Letter-GOAT-Robotics.pdf` + `Abishek-MK-Resume.pdf` + `Abishek-MK-CV.pdf`. |

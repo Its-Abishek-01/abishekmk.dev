@@ -40,6 +40,8 @@ Read order: `CLAUDE.md` → **this file** → `docs/06-progress.md` (live state)
 | GitHub | **private** `https://github.com/Its-Abishek-01/abishekmk.dev`, branches `dev` (work) and `main` (live) |
 | Firebase project | `abishekmk-dev` (owner **abishek.mk.01@gmail.com**, Blaze plan) |
 | App Hosting | backend `abishekmk`, region asia-southeast1, **auto-rollout from GitHub `main`** |
+| Brand | Logo “Slash A” in `design/logo/` (mark, mono, wordmark SVGs, icons). Site icons = `app/favicon.ico`, `icon.png`, `apple-icon.png`; previews = `app/opengraph-image.png`, `app/portfolio/opengraph-image.png` (D-038) |
+| Deploy | Commit on `dev`, then `git push origin dev` and `git push origin dev:main` (the second deploys). Last checked live 2026-12-29: icons, previews, `/contact.sh` redirect |
 | Live URL | https://abishekmk--abishekmk-dev.asia-southeast1.hosted.app |
 | Firestore | `(default)`, asia-south1, production mode, rules = deny all client access (deployed) |
 | Enquiries | `/api/enquiry` → Firestore `enquiries` → Telegram alert to Abishek's phone (verified working) |
@@ -88,6 +90,6 @@ Read order: `CLAUDE.md` → **this file** → `docs/06-progress.md` (live state)
    - Price reality: .in first year about ₹1–149 with offers (often needs a multi-year purchase), renewal about ₹899/yr. .xyz/.online look cheap but renew at ₹2,000+.
    - Before buying: Google the name for existing Indian businesses. **After buying:** switch the code's domain, then App Hosting → Settings → Domains → add it, then DNS records at the registrar.
    - If he picks a brand name, the landing page can show "Brand · by Abishek M K".
-2. After the domain: Google Search Console + sitemap submit + Google Business Profile ("App & Website Developer in Trichy").
+2. 2026-12-29: Abishek reported Search Console steps done (validate 404, sitemap, request indexing) and profile links added; indexing itself not yet confirmed. After a domain purchase: redo Search Console + sitemap submit + Google Business Profile ("App & Website Developer in Trichy").
 3. Two TEST enquiries in Firestore `enquiries` can be deleted.
 4. Old open questions still in `docs/08-open-questions.md` (testimonial from the VandiZone client, Tamil version, etc.).
