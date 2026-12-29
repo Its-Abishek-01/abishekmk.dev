@@ -374,14 +374,18 @@ if (isJunkPath(req.path)) {
     shipped: COS OD`,
    view: () => logView()},
 
-  {id:'stack', path:'stack.json', ext:'json', cmd:'cat stack.json | jq', tags:['stack','skills','tools','flutter','node','react','aws','firebase','docker'], ds:'What I reach for',
+  {id:'stack', path:'stack.json', ext:'json', cmd:'cat stack.json | jq', tags:['stack','skills','tools','flutter','node','react','aws','firebase','docker','typescript','oauth','jwt','ai','testing'], ds:'What I reach for',
    src:`{
   "mobile":  ["Flutter", "Dart", "Riverpod"],
-  "web":     ["React", "Next.js"],
-  "backend": ["Node.js", "Express", "MongoDB", "Redis", "Socket.IO"],
-  "cloud":   ["Firebase", "AWS", "Docker", "nginx", "GitHub Actions"],
+  "web":     ["React", "Next.js", "TypeScript", "Tailwind CSS",
+              "Redux Toolkit", "Material UI", "Vite", "Turborepo"],
+  "backend": ["Node.js", "Express", "MongoDB", "Redis", "Socket.IO",
+              "OAuth 2.0", "JWT", "Rate limiting", "MSG91"],
+  "cloud":   ["Firebase", "AWS", "Docker", "nginx", "GitHub Actions",
+              "SSL/TLS", "UFW", "Fail2ban", "PM2"],
   "watch":   ["Grafana", "Prometheus"],
-  "also":    ["Laravel", "Python"]
+  "ai":      ["FastAPI", "ONNX Runtime", "LightGBM", "MCP"],
+  "also":    ["Laravel", "Python", "API tests"]
 }`,
    view: () => stackView()},
 
@@ -425,11 +429,12 @@ function logView(){
 function stackView(){
   const G = [
     ['mobile', [['Flutter','Android · iOS','#54C5F8','#0B2A3A','Fl'],['Dart','language','#54C5F8','#0F2230','Dt'],['Riverpod','state','#9FE7F5','#10262C','Rp']]],
-    ['web', [['React','Massclick web · Vmark','#61DAFB','#0B2330','Re'],['Next.js','Daybook','#fff','#111','Nx']]],
-    ['backend', [['Node.js','Massclick API','#8CC84B','#15260E','No'],['Express','REST + SSR','#ddd','#1b1b1b','Ex'],['MongoDB','search, geo','#6CC24A','#10240F','Mg'],['Redis','cache','#FF6B5B','#2B0F0C','Rd'],['Socket.IO','live leads, chat','#fff','#1d1d1d','Io']]],
-    ['cloud', [['Firebase','VandiZone, Daybook','#FFCA28','#2D2206','Fb'],['AWS','S3 · Lambda','#FF9900','#2A1B05','Aw'],['Docker','API replicas','#4BA3F2','#0B1E30','Dk'],['nginx','edge','#3CC47C','#0C2217','Ng'],['GitHub Actions','CI/CD','#8BB6FF','#0E1728','GA']]],
+    ['web', [['React','Massclick web · Vmark','#61DAFB','#0B2330','Re'],['Next.js','Daybook','#fff','#111','Nx'],['TypeScript','language','#fff','#1F4E8C','Ts'],['Tailwind CSS','styling','#38BDF8','#082733','Tw'],['Redux Toolkit','state','#C4A7F5','#1F1433','Rx'],['Material UI','components','#66B2FF','#0A1F38','Mu'],['Vite','build tool','#C4A1FF','#1B1233','Vt'],['Turborepo','monorepo','#fff','#1d1d1d','Tr']]],
+    ['backend', [['Node.js','Massclick API','#8CC84B','#15260E','No'],['Express','REST + SSR','#ddd','#1b1b1b','Ex'],['MongoDB','search, geo','#6CC24A','#10240F','Mg'],['Redis','cache','#FF6B5B','#2B0F0C','Rd'],['Socket.IO','live leads, chat','#fff','#1d1d1d','Io'],['OAuth 2.0','auth server','#FFB86B','#2B1A06','Oa'],['JWT','tokens','#F472B6','#2B0C1E','Jw'],['Rate limiting','OTP abuse defence','#FF6B5B','#2B0F0C','Rl'],['MSG91','SMS','#8BB6FF','#0E1728','Ms']]],
+    ['cloud', [['Firebase','VandiZone, Daybook','#FFCA28','#2D2206','Fb'],['AWS','S3 · Lambda','#FF9900','#2A1B05','Aw'],['Docker','API replicas','#4BA3F2','#0B1E30','Dk'],['nginx','edge','#3CC47C','#0C2217','Ng'],['GitHub Actions','CI/CD','#8BB6FF','#0E1728','GA'],['SSL/TLS','certificates','#3CC47C','#0C2217','Ss'],['UFW','firewall','#FF9F6B','#2B1406','Uf'],['Fail2ban','server hardening','#FF6B5B','#2B0F0C','F2'],['PM2','process manager','#8CC84B','#15260E','Pm']]],
     ['watch', [['Grafana','alerts','#F68A3B','#2B1606','Gf'],['Prometheus','metrics','#E6522C','#2B0F08','Pr']]],
-    ['also', [['Laravel','COS OD','#FF5A4E','#2B0E0C','Lv'],['Python','deck generators','#FFD43B','#1B2433','Py']]]
+    ['ai', [['FastAPI','AI service','#2DD4BF','#06231F','Fa'],['ONNX Runtime','inference','#ddd','#1b1b1b','Ox'],['LightGBM','ML models','#B7E36B','#1A2409','Lg'],['MCP','agent tools','#FFD43B','#1B2433','Mc']]],
+    ['also', [['Laravel','COS OD','#FF5A4E','#2B0E0C','Lv'],['Python','deck generators','#FFD43B','#1B2433','Py'],['API tests','Node test runner','#8CC84B','#15260E','Te']]]
   ];
   return '<div class="groups">' + G.map(([g,l]) => '<div class="group rv"><h3>"'+g+'"</h3><div class="tools">'+l.map(t => '<div class="tool"><span class="lg" style="background:'+t[3]+';color:'+t[2]+'">'+t[4]+'</span><div><b>'+esc(t[0])+'</b><small>'+esc(t[1])+'</small></div></div>').join('')+'</div></div>').join('') + '</div>';
 }

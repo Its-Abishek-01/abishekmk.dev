@@ -92,6 +92,7 @@ Legend: `[ ]` not started · `[~]` in progress · `[x]` done · `[-]` dropped
 - [x] Full-length CV, both editions (D-032): `resume/abishek-mk-cv.html` → `resume/Abishek-MK-CV.pdf` and `resume/abishek-mk-cv-color.html` → `resume/Abishek-MK-CV-Color.pdf`, 3 A4 pages each, verified
 - [x] Cover letter template, both editions (D-033): `resume/abishek-mk-cover-letter.html` and `-color.html` → the two Cover-Letter PDFs, 1 A4 page each, 6 mm spare
 - [x] Application 1 — **GOAT Robotics** (D-034): `resume/abishek-mk-cover-letter-goat-robotics.html` (+ `-color`) → `resume/Abishek-MK-Cover-Letter-GOAT-Robotics.pdf` (+ `-Color`), 1 A4 page each, 11–12 mm spare, no slots left. **Not sent** — Abishek emails it to hr@goat-robotics.com with the résumé and CV attached. Subject, body and the attachment list are written out in `resume/email-goat-robotics.md` (email only: their /careers form takes a single file)
+- [x] Skills update 2026-12-29: OAuth 2.0, JWT, rate limiting (résumés + CV) and TypeScript (résumés); sources in `02-content-inventory.md`; four PDFs re-rendered (résumés 1 page, CVs 3). CV only: web, server, AI/ML, testing and SMS skills added. Portfolio `stack.json` (content.ts + prototype v05) carries the same skills.
 - [ ] OG images, favicon/kolam mark
 
 ## Phase 7: Launch

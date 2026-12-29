@@ -116,6 +116,20 @@ scripts and escalation contacts, and anything identifying the client's own custo
 | yoo-music (node + php) | Personal music app, Jan 2025, small | verified (public repo) — low value, lab at most |
 | Public repo audit 2026-09-22 | Public repos: Its-Abishek-01 (profile README), sound_detective, yoo-music-node/php, sample-site, web-lab-bhc, a DVRA clone, 2 forks (niloy-bhowmick, will-you-be-my-valentine) | verified via gh API |
 
+## Skills added 2026-12-29
+| Claim | Source | Status |
+|---|---|---|
+| OAuth 2.0 (password, refresh token, client credentials grants) | MC server/helper/oauthHelper.js | verified (repo) |
+| JWT | MC server dependencies (jsonwebtoken) | verified (repo) |
+| Rate limiting | OTP abuse defence, see Case-study proofs | verified |
+| TypeScript | project repos in D:\dev_abishek; already on the CV | verified (repo) |
+| MSG91 SMS | MC server/controller/msg91 | verified (repo) |
+| Tailwind CSS, Redux Toolkit, Material UI, Vite, Turborepo | dependencies in D:\dev_abishek repos | verified (repo) |
+| SSL/TLS, UFW, Fail2ban, PM2 | VPS server notes and scripts | verified |
+| FastAPI, ONNX Runtime, LightGBM | massclick-ai, tyx-scanner requirements | verified (repo) |
+| MCP tools | sidekick repo | verified (repo) |
+| Automated API tests (Node.js test runner) | MC server/tests | verified (repo) |
+
 ## Do NOT use
 - `portfolio/` (Hamish Williams' open-source repo), `skills/` (Emil Kowalski) — not Abishek's work.
 - Customer names, phone numbers, DB hostnames/IPs, internal credentials — `[private]`.
