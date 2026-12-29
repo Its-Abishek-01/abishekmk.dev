@@ -5,6 +5,10 @@ const nextConfig: NextConfig = {
   // A stray package-lock.json lives one folder up (D:\dev_abishek); pin the project root.
   turbopack: { root: process.cwd() },
   poweredByHeader: false,
+  // contact.sh is a "file" inside the portfolio, but Googlebot requested it as a URL.
+  async redirects() {
+    return [{ source: '/contact.sh', destination: '/portfolio', permanent: true }];
+  },
   async headers() {
     return [{
       source: '/:path*',
